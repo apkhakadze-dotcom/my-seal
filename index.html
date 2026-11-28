@@ -1,0 +1,935 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Seal ♡ | Luka</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f9f8f5;
+            color: #17385d;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+
+        /* NAVIGATION */
+
+        nav {
+            background-color: #fffdfa;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e8eaf0;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            font-weight: bold;
+            color: #17385d;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 35px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #17385d;
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #789bc9;
+        }
+
+
+        /* HERO SECTION */
+
+        .hero {
+            background: linear-gradient(135deg, #dce9f8, #edf3fa);
+            text-align: center;
+            padding: 65px 20px 85px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(45px, 7vw, 78px);
+            font-style: italic;
+            color: #17385d;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 19px;
+            letter-spacing: 5px;
+            margin-top: 15px;
+        }
+
+        .hero p {
+            margin-top: 15px;
+            color: #54708e;
+            font-size: 14px;
+        }
+
+
+        /* CERTIFICATE */
+
+        .certificate {
+            background: #fffdfa;
+            max-width: 950px;
+            margin: -35px auto 70px;
+            padding: 50px 30px;
+            position: relative;
+            border: 3px double #6689b8;
+            outline: 8px solid #fffdfa;
+            box-shadow: 0 12px 35px rgba(40, 67, 103, 0.08);
+            text-align: center;
+        }
+
+        .ribbon {
+            width: 210px;
+            max-width: 75%;
+            margin: -105px auto 20px;
+            position: relative;
+        }
+
+        .ribbon svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .certificate-label {
+            letter-spacing: 7px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .certifies {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 20px;
+            margin-top: 25px;
+        }
+
+        .luka-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 75px;
+            font-style: italic;
+            color: #17385d;
+            margin: 5px 0;
+        }
+
+        .recognized {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-style: italic;
+        }
+
+        .award {
+            display: inline-block;
+            background-color: #e5edf8;
+            padding: 10px 30px;
+            border-radius: 40px;
+            font-size: 17px;
+            letter-spacing: 4px;
+            font-weight: bold;
+            margin: 15px 0 30px;
+        }
+
+
+        /* CERTIFICATE CONTENT */
+
+        .certificate-bottom {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+
+        /* BIG CUTE SEAL */
+
+        .seal {
+            width: 260px;
+            margin: 0 auto;
+            line-height: 1;
+            position: relative;
+        }
+
+        .seal svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            overflow: visible;
+        }
+
+        .seal-caption {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+
+        /* QUALITIES */
+
+        .qualities {
+            text-align: left;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 20px;
+            line-height: 2;
+        }
+
+        .qualities span {
+            color: #6689b8;
+            margin-right: 10px;
+        }
+
+
+        /* CUSTOM MEDAL */
+
+        .medal {
+            width: 90px;
+        }
+
+        .medal svg {
+            width: 100%;
+            height: auto;
+        }
+
+
+        /* SIGNATURE */
+
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 22px;
+            margin-top: 35px;
+        }
+
+
+        /* OTHER SECTIONS */
+
+        .section {
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #17385d;
+        }
+
+        .section-text {
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.9;
+            color: #637b96;
+            font-size: 15px;
+        }
+
+        .blue-section {
+            background-color: #e7eff9;
+        }
+
+        .cute-box {
+            max-width: 700px;
+            margin: 30px auto 0;
+            padding: 35px;
+            background: #fffdfa;
+            border-radius: 12px;
+            border: 1px solid #d9e4f2;
+        }
+
+        .cute-box p {
+            font-family: 'Playfair Display', serif;
+            font-size: 21px;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+
+        /* OUR MOMENTS */
+
+        .moments {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .moment-card {
+            background: white;
+            border: 1px solid #dce6f2;
+            padding: 30px;
+            width: 230px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .moment-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(40, 67, 103, 0.08);
+        }
+
+        .moment-card .emoji {
+            font-size: 40px;
+        }
+
+        .moment-card h3 {
+            font-family: 'Playfair Display', serif;
+            margin: 15px 0 8px;
+        }
+
+        .moment-card p {
+            color: #71849a;
+            font-size: 13px;
+        }
+
+
+        /* LOVE NOTE */
+
+        .note {
+            background-color: #dce9f8;
+        }
+
+        .note-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 30px;
+            background-color: #244c79;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            letter-spacing: 1px;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .note-button:hover {
+            background-color: #6689b8;
+            transform: translateY(-3px);
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #7890aa;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+
+        /* MOBILE RESPONSIVE DESIGN */
+
+        @media (max-width: 650px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                font-size: 10px;
+                letter-spacing: 1px;
+            }
+
+            .certificate {
+                margin: -25px 18px 55px;
+                padding: 45px 15px;
+            }
+
+            .certificate-label {
+                font-size: 12px;
+                letter-spacing: 4px;
+            }
+
+            .luka-name {
+                font-size: 58px;
+            }
+
+            .award {
+                font-size: 12px;
+                letter-spacing: 2px;
+                padding: 10px 15px;
+            }
+
+            .certificate-bottom {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .seal {
+                width: 210px;
+            }
+
+            .qualities {
+                font-size: 18px;
+            }
+
+            .medal {
+                width: 75px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .cute-box {
+                padding: 25px 18px;
+            }
+
+            .cute-box p {
+                font-size: 18px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="#home" class="logo">♡ My Seal</a>
+
+        <ul class="nav-links">
+
+            <li><a href="#home">HOME</a></li>
+
+            <li><a href="#about">ABOUT YOU</a></li>
+
+            <li><a href="#moments">OUR MOMENTS</a></li>
+
+            <li><a href="#note">A NOTE</a></li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <h1>Seal Certificate ♡</h1>
+
+        <h2>THE BEST SEAL IN THE WORLD</h2>
+
+        <p>
+            One very special certificate for one very special person.
+        </p>
+
+    </section>
+
+
+
+    <!-- OFFICIAL CERTIFICATE -->
+
+    <section class="certificate">
+
+
+        <!-- NEW BABY BLUE BOW -->
+
+        <div class="ribbon">
+
+            <svg viewBox="0 0 240 130"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <!-- Left ribbon loop -->
+                <path d="M116 48
+                         C85 5 25 0 15 24
+                         C5 50 48 70 113 65
+                         L116 48Z"
+                      fill="#c9ddf5"
+                      stroke="#5279a9"
+                      stroke-width="3"/>
+
+                <!-- Right ribbon loop -->
+                <path d="M124 48
+                         C155 5 215 0 225 24
+                         C235 50 192 70 127 65
+                         L124 48Z"
+                      fill="#dceafa"
+                      stroke="#5279a9"
+                      stroke-width="3"/>
+
+                <!-- Left ribbon tail -->
+                <path d="M102 55
+                         L65 119
+                         L111 100
+                         L125 65Z"
+                      fill="#a9c6e9"
+                      stroke="#5279a9"
+                      stroke-width="3"
+                      stroke-linejoin="round"/>
+
+                <!-- Right ribbon tail -->
+                <path d="M138 55
+                         L175 119
+                         L129 100
+                         L115 65Z"
+                      fill="#c0d7f2"
+                      stroke="#5279a9"
+                      stroke-width="3"
+                      stroke-linejoin="round"/>
+
+                <!-- Center knot -->
+                <rect x="105" y="35"
+                      width="30" height="30"
+                      rx="9"
+                      fill="#789bc9"
+                      stroke="#5279a9"
+                      stroke-width="3"/>
+
+                <!-- Ribbon highlights -->
+                <path d="M25 27 Q60 12 99 46"
+                      fill="none"
+                      stroke="#edf5ff"
+                      stroke-width="4"
+                      stroke-linecap="round"/>
+
+                <path d="M215 27 Q180 12 141 46"
+                      fill="none"
+                      stroke="#edf5ff"
+                      stroke-width="4"
+                      stroke-linecap="round"/>
+
+            </svg>
+
+        </div>
+
+
+
+        <p class="certificate-label">
+            OFFICIAL CERTIFICATE
+        </p>
+
+
+        <p class="certifies">
+            This certifies that
+        </p>
+
+
+        <h2 class="luka-name">
+            Luka
+        </h2>
+
+
+        <p class="recognized">
+            is officially recognized as
+        </p>
+
+
+        <div class="award">
+            THE BEST SEAL IN THE WORLD
+        </div>
+
+
+
+        <!-- CERTIFICATE BOTTOM -->
+
+        <div class="certificate-bottom">
+
+
+            <!-- BIG CUTE BABY SEAL -->
+
+            <div>
+
+                <div class="seal">
+
+                    <svg viewBox="0 0 300 220"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <!-- Shadow -->
+                        <ellipse cx="150" cy="194"
+                                 rx="105" ry="10"
+                                 fill="#dce7f5"/>
+
+                        <!-- Tail -->
+                        <path d="M65 163
+                                 Q20 155 25 185
+                                 Q45 207 94 185"
+                              fill="#b9d0eb"
+                              stroke="#5279a9"
+                              stroke-width="4"/>
+
+                        <!-- Main body -->
+                        <path d="M43 169
+                                 Q30 130 67 116
+                                 Q65 45 145 34
+                                 Q226 25 242 105
+                                 Q278 117 266 162
+                                 Q256 188 215 184
+                                 L85 187
+                                 Q48 190 43 169Z"
+                              fill="#dceafa"
+                              stroke="#5279a9"
+                              stroke-width="4"
+                              stroke-linejoin="round"/>
+
+                        <!-- Belly -->
+                        <ellipse cx="153" cy="151"
+                                 rx="68" ry="37"
+                                 fill="#eef5fc"/>
+
+                        <!-- Left flipper -->
+                        <path d="M80 157
+                                 Q52 178 75 191
+                                 Q103 194 120 167"
+                              fill="#c4d9f0"
+                              stroke="#5279a9"
+                              stroke-width="4"/>
+
+                        <!-- Right flipper -->
+                        <path d="M202 165
+                                 Q226 190 246 181
+                                 Q257 168 224 147"
+                              fill="#c4d9f0"
+                              stroke="#5279a9"
+                              stroke-width="4"/>
+
+                        <!-- Eyes -->
+                        <circle cx="119" cy="104"
+                                r="5" fill="#17385d"/>
+
+                        <circle cx="181" cy="104"
+                                r="5" fill="#17385d"/>
+
+                        <!-- Nose -->
+                        <path d="M145 116
+                                 Q150 110 155 116
+                                 Q150 124 145 116Z"
+                              fill="#5279a9"/>
+
+                        <!-- Smile -->
+                        <path d="M150 121
+                                 Q140 137 130 125
+                                 M150 121
+                                 Q160 137 170 125"
+                              fill="none"
+                              stroke="#5279a9"
+                              stroke-width="3"
+                              stroke-linecap="round"/>
+
+                        <!-- Pink cheeks -->
+                        <ellipse cx="101" cy="124"
+                                 rx="13" ry="7"
+                                 fill="#efb7c5"
+                                 opacity=".8"/>
+
+                        <ellipse cx="199" cy="124"
+                                 rx="13" ry="7"
+                                 fill="#efb7c5"
+                                 opacity=".8"/>
+
+                        <!-- Whiskers -->
+                        <path d="M90 110 L65 105
+                                 M90 119 L67 125
+                                 M210 110 L235 105
+                                 M210 119 L233 125"
+                              stroke="#5279a9"
+                              stroke-width="2"
+                              stroke-linecap="round"/>
+
+                        <!-- Little heart -->
+                        <path d="M224 43
+                                 C208 26 193 48 224 68
+                                 C255 48 240 26 224 43Z"
+                              fill="#a8c6eb"/>
+
+                    </svg>
+
+                </div>
+
+                <p class="seal-caption">
+                    A very special seal ♡
+                </p>
+
+            </div>
+
+
+
+            <!-- QUALITIES -->
+
+            <div class="qualities">
+
+                <p><span>♡</span> Kindest heart</p>
+
+                <p><span>♡</span> Biggest support</p>
+
+                <p><span>♡</span> My favorite person</p>
+
+            </div>
+
+
+
+            <!-- CUSTOM MEDAL -->
+
+            <div class="medal">
+
+                <svg viewBox="0 0 100 120"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <!-- Ribbon -->
+                    <path d="M28 5 L45 5 L50 48 L35 48Z"
+                          fill="#9bbce4"/>
+
+                    <path d="M55 5 L72 5 L65 48 L50 48Z"
+                          fill="#6689b8"/>
+
+                    <!-- Medal -->
+                    <circle cx="50" cy="73" r="30"
+                            fill="#dce9f8"
+                            stroke="#6689b8"
+                            stroke-width="4"/>
+
+                    <circle cx="50" cy="73" r="23"
+                            fill="none"
+                            stroke="#6689b8"
+                            stroke-width="2"/>
+
+                    <!-- Star -->
+                    <path d="M50 53
+                             L56 67
+                             L71 68
+                             L60 78
+                             L63 92
+                             L50 84
+                             L37 92
+                             L40 78
+                             L29 68
+                             L44 67Z"
+                          fill="#6689b8"/>
+
+                </svg>
+
+            </div>
+
+
+        </div>
+
+
+
+        <p class="signature">
+            With all my love, Tusa ♡
+        </p>
+
+
+    </section>
+
+
+
+    <!-- ABOUT LUKA -->
+
+    <section class="section blue-section" id="about">
+
+        <h2 class="section-title">
+            A Little About My Seal
+        </h2>
+
+        <p class="section-text">
+
+            Every seal is special, but mine is one of a kind.
+
+            He has the sweetest heart, the cutest smile
+            and a very special place in my life.
+
+            <br><br>
+
+            Officially the cutest seal ever.
+            No competition allowed. ♡
+
+        </p>
+
+
+        <div class="cute-box">
+
+            <p>
+                "If I could choose my favorite person
+                in the whole world, I would still choose you."
+            </p>
+
+            <p style="font-size: 15px; margin-top: 15px;">
+                — Tusa
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- OUR MOMENTS -->
+
+    <section class="section" id="moments">
+
+        <h2 class="section-title">
+            Our Little World ♡
+        </h2>
+
+        <p class="section-text">
+            Some of my favorite things are simply
+            the moments I get to spend with you.
+        </p>
+
+
+        <div class="moments">
+
+
+            <div class="moment-card">
+
+                <div class="emoji">🧸</div>
+
+                <h3>My Safe Place</h3>
+
+                <p>Being next to you.</p>
+
+            </div>
+
+
+            <div class="moment-card">
+
+                <div class="emoji">💙</div>
+
+                <h3>My Favorite</h3>
+
+                <p>You, always you.</p>
+
+            </div>
+
+
+            <div class="moment-card">
+
+                <div class="emoji">🦭</div>
+
+                <h3>My Silly Seal</h3>
+
+                <p>The cutest one in the world.</p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PERSONAL LOVE NOTE -->
+
+    <section class="section note" id="note">
+
+        <h2 class="section-title">
+            A Little Note For You
+        </h2>
+
+
+        <div class="cute-box">
+
+            <p>
+
+                Dear Luka,
+
+                <br><br>
+
+                I just wanted to make something little
+                to remind you how special you are to me.
+
+                You are my favorite seal in the whole world,
+                and I am so lucky to have you.
+
+                <br><br>
+
+                Thank you for being you.
+
+                <br>
+
+                I love you, my Seal. ♡
+
+                <br><br>
+
+                Forever your Tusa.
+
+            </p>
+
+        </div>
+
+
+        <a href="#home" class="note-button">
+            BACK TO YOUR CERTIFICATE ♡
+        </a>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        MADE WITH LOVE BY TUSA FOR LUKA ♡
+
+        <br><br>
+
+        THE BEST SEAL IN THE WORLD — 2026
+
+    </footer>
+
+
+</body>
+</html>
